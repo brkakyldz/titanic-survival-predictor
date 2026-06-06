@@ -1,7 +1,5 @@
 # 🚢 Titanic Survival Prediction - Streamlit Application
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge.svg)](https://titanic-survival-predictor-brkakyldz.streamlit.app/)
-
 > **Application Link:** [Click here](https://titanic-survival-predictor-brkakyldz.streamlit.app/)
 
 A comprehensive Streamlit web application for predicting Titanic passenger survival using machine learning and visualizing key insights from the dataset.
