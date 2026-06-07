@@ -68,7 +68,7 @@ titanic-survival-predictor/
 
 ### Start the Streamlit Server
 ```bash
-streamlit run streamlit_app.py
+python -m streamlit run app.py
 ```
 
 ### Using the Application
