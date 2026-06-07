@@ -1,5 +1,7 @@
 # 🚢 Titanic Survival Prediction - Streamlit Application
 
+> **Application Link:** [Click here](https://titanic-survival-predictor-brkakyldz.streamlit.app/)
+
 A comprehensive Streamlit web application for predicting Titanic passenger survival using machine learning and visualizing key insights from the dataset.
 
 ## Features
